@@ -29,7 +29,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     sendResponse(false, 'POST method required.');
 }
 
-$expectedToken = getenv('BODY_MONITOR_API_TOKEN');
+$expectedToken = getenv('API_TOKEN');
 $receivedToken = $_SERVER['HTTP_X_API_TOKEN'] ?? '';
 
 if (!$expectedToken || !hash_equals($expectedToken, $receivedToken)) {
