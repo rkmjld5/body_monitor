@@ -1,4 +1,3 @@
-
 <?php
 /*
   BODY MONITOR - LATEST READING API
